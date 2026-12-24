@@ -1,5 +1,5 @@
-const CACHE_NAME = 'boanoite-v2';
-const ASSETS = ['./index.html', './manifest.json'];
+const CACHE_NAME = 'boanoite-v3';
+const ASSETS = ['./index.html', './manifest.json', './natal.js'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
